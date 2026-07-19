@@ -247,6 +247,84 @@
         color: #888;
       }
 
+      @media (max-width: 768px) {
+        html,
+        body {
+          background: #fff;
+        }
+        .stage {
+          padding: 0;
+          align-items: stretch;
+        }
+        .cv {
+          width: 100%;
+          padding: 32px 20px;
+          box-shadow: none;
+        }
+
+        .name {
+          font-size: 30px;
+        }
+        .photo {
+          width: 60px;
+          height: 60px;
+        }
+
+        .grid {
+          grid-template-columns: 1fr;
+          gap: 28px;
+        }
+        .col:first-child {
+          order: 2;
+        }
+        .col:last-child {
+          order: 1;
+        }
+
+        .item-head {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 2px;
+        }
+
+        .label {
+          font-size: 11px;
+        }
+        .lines {
+          font-size: 14px;
+        }
+        .row-title {
+          font-size: 13px;
+        }
+        .row-detail {
+          font-size: 14px;
+        }
+        .edu-school {
+          font-size: 14px;
+        }
+        .edu-meta {
+          font-size: 12px;
+        }
+        .profile {
+          font-size: 15px;
+        }
+        .item-title {
+          font-size: 16px;
+        }
+        .bullets {
+          font-size: 14px;
+        }
+        .proj-name {
+          font-size: 15px;
+        }
+        .proj-desc {
+          font-size: 14px;
+        }
+        .proj-tech {
+          font-size: 11px;
+        }
+      }
+
       @media print {
         html,
         body {
@@ -283,11 +361,11 @@
         skills: [
           {
             title: "Languages",
-            detail: "HTML, CSS, Javascript, TypeScript, Java, Python, SQL",
+            detail: "HTML, CSS, Javascript, TypeScript, Java, Python, SQL, PHP",
           },
           {
             title: "Frameworks",
-            detail: "React, Next.js, Vue,  Node.js, SpringBoot, FastAPI",
+            detail: "React, Next.js, Vue,  Node.js, SpringBoot, FastAPI, WordPress",
           },
           {
             title: "AI & Agentic",
@@ -343,19 +421,19 @@
         projects: [
           {
             name: "ClovaNote",
-            tag: "NAVER WORKS",
+            tag: "Naver Cloud Platform",
             desc: "Enterprise AI meeting platform consisting of an Admin Portal, Operations Console, and Microsoft Teams integration. Designed the micro-frontend architecture, Express BFF, Azure AD/Works OAuth authentication, and multi-region deployment across Korea and Japan.",
             tech: "React 18 · TypeScript · Web Components · Express.js · Redis · Azure AD · Works OAuth · Webpack 5 · Vite · Jest · Vitest",
           },
           {
             name: "AI Call",
-            tag: "NAVER Cloud Platform",
+            tag: "Naver Cloud Platform",
             desc: "Enterprise AI Contact Center platform with tenant provisioning, operator console, and real-time monitoring. Built SSR architecture, IAM authorization, and WebSocket-based communication for KR/JP cloud environments.",
             tech: "Vue 3 · TypeScript · Vite · Pinia · Vuex · Express SSR · WebSocket · STOMP.js · GitHub Actions · SonarQube",
           },
           {
             name: "CareCall",
-            tag: "NAVER Cloud Platform",
+            tag: "Naver Cloud Platform",
             desc: "AI-powered care-call platform for campaign management and automated wellbeing calls. Developed multilingual applications, RBAC, GitOps deployment workflows, and scalable build pipelines.",
             tech: "React 18 · TypeScript · Redux Toolkit · Vue 3 · Express SSR · i18next · ArgoCD · Argo Rollouts · Vitest · Jest",
           },
